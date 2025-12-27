@@ -3,6 +3,46 @@
   "WorkspaceRootPath": "D:\\DESARROLLO SERVICIOS WEB\\ExSus\\DSW_Proyecto_Final\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{46A7DF61-067E-4284-9FA2-3BB5355D397F}|DSW_Proyecto_Final_API\\DSW_Proyecto_Final_API.csproj|d:\\desarrollo servicios web\\exsus\\dsw_proyecto_final\\dsw_proyecto_final_api\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46A7DF61-067E-4284-9FA2-3BB5355D397F}|DSW_Proyecto_Final_API\\DSW_Proyecto_Final_API.csproj|solutionrelative:dsw_proyecto_final_api\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46A7DF61-067E-4284-9FA2-3BB5355D397F}|DSW_Proyecto_Final_API\\DSW_Proyecto_Final_API.csproj|d:\\desarrollo servicios web\\exsus\\dsw_proyecto_final\\dsw_proyecto_final_api\\models\\pago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46A7DF61-067E-4284-9FA2-3BB5355D397F}|DSW_Proyecto_Final_API\\DSW_Proyecto_Final_API.csproj|solutionrelative:dsw_proyecto_final_api\\models\\pago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46A7DF61-067E-4284-9FA2-3BB5355D397F}|DSW_Proyecto_Final_API\\DSW_Proyecto_Final_API.csproj|d:\\desarrollo servicios web\\exsus\\dsw_proyecto_final\\dsw_proyecto_final_api\\models\\metodopago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46A7DF61-067E-4284-9FA2-3BB5355D397F}|DSW_Proyecto_Final_API\\DSW_Proyecto_Final_API.csproj|solutionrelative:dsw_proyecto_final_api\\models\\metodopago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46A7DF61-067E-4284-9FA2-3BB5355D397F}|DSW_Proyecto_Final_API\\DSW_Proyecto_Final_API.csproj|d:\\desarrollo servicios web\\exsus\\dsw_proyecto_final\\dsw_proyecto_final_api\\models\\tipousuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46A7DF61-067E-4284-9FA2-3BB5355D397F}|DSW_Proyecto_Final_API\\DSW_Proyecto_Final_API.csproj|solutionrelative:dsw_proyecto_final_api\\models\\tipousuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46A7DF61-067E-4284-9FA2-3BB5355D397F}|DSW_Proyecto_Final_API\\DSW_Proyecto_Final_API.csproj|d:\\desarrollo servicios web\\exsus\\dsw_proyecto_final\\dsw_proyecto_final_api\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46A7DF61-067E-4284-9FA2-3BB5355D397F}|DSW_Proyecto_Final_API\\DSW_Proyecto_Final_API.csproj|solutionrelative:dsw_proyecto_final_api\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46A7DF61-067E-4284-9FA2-3BB5355D397F}|DSW_Proyecto_Final_API\\DSW_Proyecto_Final_API.csproj|d:\\desarrollo servicios web\\exsus\\dsw_proyecto_final\\dsw_proyecto_final_api\\models\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46A7DF61-067E-4284-9FA2-3BB5355D397F}|DSW_Proyecto_Final_API\\DSW_Proyecto_Final_API.csproj|solutionrelative:dsw_proyecto_final_api\\models\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46A7DF61-067E-4284-9FA2-3BB5355D397F}|DSW_Proyecto_Final_API\\DSW_Proyecto_Final_API.csproj|d:\\desarrollo servicios web\\exsus\\dsw_proyecto_final\\dsw_proyecto_final_api\\models\\categoriaproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46A7DF61-067E-4284-9FA2-3BB5355D397F}|DSW_Proyecto_Final_API\\DSW_Proyecto_Final_API.csproj|solutionrelative:dsw_proyecto_final_api\\models\\categoriaproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46A7DF61-067E-4284-9FA2-3BB5355D397F}|DSW_Proyecto_Final_API\\DSW_Proyecto_Final_API.csproj|d:\\desarrollo servicios web\\exsus\\dsw_proyecto_final\\dsw_proyecto_final_api\\models\\estado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46A7DF61-067E-4284-9FA2-3BB5355D397F}|DSW_Proyecto_Final_API\\DSW_Proyecto_Final_API.csproj|solutionrelative:dsw_proyecto_final_api\\models\\estado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46A7DF61-067E-4284-9FA2-3BB5355D397F}|DSW_Proyecto_Final_API\\DSW_Proyecto_Final_API.csproj|d:\\desarrollo servicios web\\exsus\\dsw_proyecto_final\\dsw_proyecto_final_api\\models\\carrito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46A7DF61-067E-4284-9FA2-3BB5355D397F}|DSW_Proyecto_Final_API\\DSW_Proyecto_Final_API.csproj|solutionrelative:dsw_proyecto_final_api\\models\\carrito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46A7DF61-067E-4284-9FA2-3BB5355D397F}|DSW_Proyecto_Final_API\\DSW_Proyecto_Final_API.csproj|d:\\desarrollo servicios web\\exsus\\dsw_proyecto_final\\dsw_proyecto_final_api\\models\\detalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46A7DF61-067E-4284-9FA2-3BB5355D397F}|DSW_Proyecto_Final_API\\DSW_Proyecto_Final_API.csproj|solutionrelative:dsw_proyecto_final_api\\models\\detalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{9B426DF2-2EA5-48EB-859F-E56BA68FEACD}|DSW_Proyecto_Final_MVC\\DSW_Proyecto_Final_MVC.csproj|d:\\desarrollo servicios web\\exsus\\dsw_proyecto_final\\dsw_proyecto_final_mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9B426DF2-2EA5-48EB-859F-E56BA68FEACD}|DSW_Proyecto_Final_MVC\\DSW_Proyecto_Final_MVC.csproj|solutionrelative:dsw_proyecto_final_mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -23,6 +63,136 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "D:\\DESARROLLO SERVICIOS WEB\\ExSus\\DSW_Proyecto_Final\\DSW_Proyecto_Final_API\\Models\\Producto.cs",
+              "RelativeDocumentMoniker": "DSW_Proyecto_Final_API\\Models\\Producto.cs",
+              "ToolTip": "D:\\DESARROLLO SERVICIOS WEB\\ExSus\\DSW_Proyecto_Final\\DSW_Proyecto_Final_API\\Models\\Producto.cs",
+              "RelativeToolTip": "DSW_Proyecto_Final_API\\Models\\Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T02:19:13.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TipoUsuario.cs",
+              "DocumentMoniker": "D:\\DESARROLLO SERVICIOS WEB\\ExSus\\DSW_Proyecto_Final\\DSW_Proyecto_Final_API\\Models\\TipoUsuario.cs",
+              "RelativeDocumentMoniker": "DSW_Proyecto_Final_API\\Models\\TipoUsuario.cs",
+              "ToolTip": "D:\\DESARROLLO SERVICIOS WEB\\ExSus\\DSW_Proyecto_Final\\DSW_Proyecto_Final_API\\Models\\TipoUsuario.cs",
+              "RelativeToolTip": "DSW_Proyecto_Final_API\\Models\\TipoUsuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T02:18:42.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Pago.cs",
+              "DocumentMoniker": "D:\\DESARROLLO SERVICIOS WEB\\ExSus\\DSW_Proyecto_Final\\DSW_Proyecto_Final_API\\Models\\Pago.cs",
+              "RelativeDocumentMoniker": "DSW_Proyecto_Final_API\\Models\\Pago.cs",
+              "ToolTip": "D:\\DESARROLLO SERVICIOS WEB\\ExSus\\DSW_Proyecto_Final\\DSW_Proyecto_Final_API\\Models\\Pago.cs",
+              "RelativeToolTip": "DSW_Proyecto_Final_API\\Models\\Pago.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T02:19:27.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MetodoPago.cs",
+              "DocumentMoniker": "D:\\DESARROLLO SERVICIOS WEB\\ExSus\\DSW_Proyecto_Final\\DSW_Proyecto_Final_API\\Models\\MetodoPago.cs",
+              "RelativeDocumentMoniker": "DSW_Proyecto_Final_API\\Models\\MetodoPago.cs",
+              "ToolTip": "D:\\DESARROLLO SERVICIOS WEB\\ExSus\\DSW_Proyecto_Final\\DSW_Proyecto_Final_API\\Models\\MetodoPago.cs",
+              "RelativeToolTip": "DSW_Proyecto_Final_API\\Models\\MetodoPago.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T02:28:04.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "D:\\DESARROLLO SERVICIOS WEB\\ExSus\\DSW_Proyecto_Final\\DSW_Proyecto_Final_API\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "DSW_Proyecto_Final_API\\Models\\Usuario.cs",
+              "ToolTip": "D:\\DESARROLLO SERVICIOS WEB\\ExSus\\DSW_Proyecto_Final\\DSW_Proyecto_Final_API\\Models\\Usuario.cs",
+              "RelativeToolTip": "DSW_Proyecto_Final_API\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T02:18:27.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Venta.cs",
+              "DocumentMoniker": "D:\\DESARROLLO SERVICIOS WEB\\ExSus\\DSW_Proyecto_Final\\DSW_Proyecto_Final_API\\Models\\Venta.cs",
+              "RelativeDocumentMoniker": "DSW_Proyecto_Final_API\\Models\\Venta.cs",
+              "ToolTip": "D:\\DESARROLLO SERVICIOS WEB\\ExSus\\DSW_Proyecto_Final\\DSW_Proyecto_Final_API\\Models\\Venta.cs",
+              "RelativeToolTip": "DSW_Proyecto_Final_API\\Models\\Venta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T02:18:52.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CategoriaProducto.cs",
+              "DocumentMoniker": "D:\\DESARROLLO SERVICIOS WEB\\ExSus\\DSW_Proyecto_Final\\DSW_Proyecto_Final_API\\Models\\CategoriaProducto.cs",
+              "RelativeDocumentMoniker": "DSW_Proyecto_Final_API\\Models\\CategoriaProducto.cs",
+              "ToolTip": "D:\\DESARROLLO SERVICIOS WEB\\ExSus\\DSW_Proyecto_Final\\DSW_Proyecto_Final_API\\Models\\CategoriaProducto.cs",
+              "RelativeToolTip": "DSW_Proyecto_Final_API\\Models\\CategoriaProducto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T02:29:10.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Estado.cs",
+              "DocumentMoniker": "D:\\DESARROLLO SERVICIOS WEB\\ExSus\\DSW_Proyecto_Final\\DSW_Proyecto_Final_API\\Models\\Estado.cs",
+              "RelativeDocumentMoniker": "DSW_Proyecto_Final_API\\Models\\Estado.cs",
+              "ToolTip": "D:\\DESARROLLO SERVICIOS WEB\\ExSus\\DSW_Proyecto_Final\\DSW_Proyecto_Final_API\\Models\\Estado.cs",
+              "RelativeToolTip": "DSW_Proyecto_Final_API\\Models\\Estado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T02:28:42.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Carrito.cs",
+              "DocumentMoniker": "D:\\DESARROLLO SERVICIOS WEB\\ExSus\\DSW_Proyecto_Final\\DSW_Proyecto_Final_API\\Models\\Carrito.cs",
+              "RelativeDocumentMoniker": "DSW_Proyecto_Final_API\\Models\\Carrito.cs",
+              "ToolTip": "D:\\DESARROLLO SERVICIOS WEB\\ExSus\\DSW_Proyecto_Final\\DSW_Proyecto_Final_API\\Models\\Carrito.cs",
+              "RelativeToolTip": "DSW_Proyecto_Final_API\\Models\\Carrito.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T02:28:29.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DetalleVenta.cs",
+              "DocumentMoniker": "D:\\DESARROLLO SERVICIOS WEB\\ExSus\\DSW_Proyecto_Final\\DSW_Proyecto_Final_API\\Models\\DetalleVenta.cs",
+              "RelativeDocumentMoniker": "DSW_Proyecto_Final_API\\Models\\DetalleVenta.cs",
+              "ToolTip": "D:\\DESARROLLO SERVICIOS WEB\\ExSus\\DSW_Proyecto_Final\\DSW_Proyecto_Final_API\\Models\\DetalleVenta.cs",
+              "RelativeToolTip": "DSW_Proyecto_Final_API\\Models\\DetalleVenta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T02:28:18.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "HomeController.cs",
               "DocumentMoniker": "D:\\DESARROLLO SERVICIOS WEB\\ExSus\\DSW_Proyecto_Final\\DSW_Proyecto_Final_MVC\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "DSW_Proyecto_Final_MVC\\Controllers\\HomeController.cs",
