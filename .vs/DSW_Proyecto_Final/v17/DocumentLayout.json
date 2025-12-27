@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DESARROLLO SERVICIOS WEB\\ExSus\\DSW_Proyecto_Final\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9B426DF2-2EA5-48EB-859F-E56BA68FEACD}|DSW_Proyecto_Final_MVC\\DSW_Proyecto_Final_MVC.csproj|d:\\desarrollo servicios web\\exsus\\dsw_proyecto_final\\dsw_proyecto_final_mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B426DF2-2EA5-48EB-859F-E56BA68FEACD}|DSW_Proyecto_Final_MVC\\DSW_Proyecto_Final_MVC.csproj|solutionrelative:dsw_proyecto_final_mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\DESARROLLO SERVICIOS WEB\\ExSus\\DSW_Proyecto_Final\\DSW_Proyecto_Final_MVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "DSW_Proyecto_Final_MVC\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\DESARROLLO SERVICIOS WEB\\ExSus\\DSW_Proyecto_Final\\DSW_Proyecto_Final_MVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "DSW_Proyecto_Final_MVC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T00:50:28.188Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
